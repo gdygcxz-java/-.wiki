@@ -2,3 +2,4 @@
 逻辑回归简介（优缺点以及和线性回归的对比）：https://easyai.tech/ai-definition/logistic-regression/
 逻辑回归详解：https://zhuanlan.zhihu.com/p/74874291
 线性判别分析：https://www.cnblogs.com/pinard/p/6244265.html
+多分类问题：https://machinelearningmastery.com/one-vs-rest-and-one-vs-one-for-multi-class-classification/
