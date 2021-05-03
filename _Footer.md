@@ -7,3 +7,4 @@
 反向传播算法（机器学习）：https://blog.csdn.net/ft_sunshine/article/details/90221691
 AdaBoost算法详解：https://easyai.tech/ai-definition/adaboost/
 Bootsing和Bagging的详细解释：https://easyai.tech/ai-definition/adaboost/
+随机森林：https://easyai.tech/ai-definition/random-forest/
