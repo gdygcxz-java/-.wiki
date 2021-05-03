@@ -5,3 +5,4 @@
 多分类问题：https://machinelearningmastery.com/one-vs-rest-and-one-vs-one-for-multi-class-classification/
 全局最优和局部最优：https://blog.csdn.net/weixin_40493805/article/details/101595423
 反向传播算法（机器学习）：https://blog.csdn.net/ft_sunshine/article/details/90221691
+AdaBoost算法详解：https://easyai.tech/ai-definition/adaboost/
