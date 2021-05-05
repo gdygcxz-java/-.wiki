@@ -13,3 +13,4 @@ DBSCAN算法详解：https://blog.csdn.net/huacha__/article/details/81094891
 DBSCAN算法与K-means算法的对比详解：https://www.cnblogs.com/hdu-2010/p/4621258.html
 lazy Learning算法详解：https://en.wikipedia.org/wiki/Lazy_learning
 KNN算法详解：https://zh.wikipedia.org/wiki/K-%E8%BF%91%E9%82%BB%E7%AE%97%E6%B3%95
+朴素贝叶斯算法：https://zhuanlan.zhihu.com/p/26262151
