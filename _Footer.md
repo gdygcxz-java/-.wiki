@@ -15,3 +15,4 @@ lazy Learning算法详解：https://en.wikipedia.org/wiki/Lazy_learning
 KNN算法详解：https://zh.wikipedia.org/wiki/K-%E8%BF%91%E9%82%BB%E7%AE%97%E6%B3%95
 朴素贝叶斯算法：https://zhuanlan.zhihu.com/p/26262151
 蜂群算法：https://zhuanlan.zhihu.com/p/253220840
+遗传算法：https://www.jianshu.com/p/ae5157c26af9
