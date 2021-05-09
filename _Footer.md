@@ -17,3 +17,4 @@ KNN算法详解：https://zh.wikipedia.org/wiki/K-%E8%BF%91%E9%82%BB%E7%AE%97%E6
 蜂群算法：https://zhuanlan.zhihu.com/p/253220840
 遗传算法：https://www.jianshu.com/p/ae5157c26af9
 感知机：https://zhuanlan.zhihu.com/p/72040253#:~:text=%E6%84%9F%E7%9F%A5%E6%9C%BA(Perceptron)%E5%9C%A81957,%E6%AD%A3%E8%B4%9F%E4%BA%8C%E7%B1%BB%E5%88%86%E7%A6%BB%E3%80%82
+推荐系统：https://zhuanlan.zhihu.com/p/27502172
